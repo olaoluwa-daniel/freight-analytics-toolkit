@@ -1,32 +1,49 @@
-Freight Analytics Toolkit
-An open-source MySQL project designed to simplify freight forwarding, shipment management, and logistics data analysis.
+# Freight Analytics Toolkit
 
-Project Objectives
-- Improve logistics data management.
-- Analyze freight costs and shipment profitability.
-- Monitor shipment performance and delivery timelines.
-- Automate operational reporting using SQL.
-- Provide practical datasets for SQL learners and logistics professionals.
-Planned Features
-- Shipment management database
+An open-source MySQL toolkit for freight forwarding,
+shipment management and logistics data analytics.
+
+## Current Features
+
 - Customer and carrier management
-- Freight cost and revenue analysis
-- Shipment profitability reports
-- Stored procedures, triggers, and scheduled events
-- Advanced SQL analytics using window functions
-- Sample datasets and documentation
-Technologies
-- MySQL
-- SQL
-- MySQL Workbench
-Project Status
+- Shipment management and tracking
+- Freight cost analysis
+- Shipment profitability analysis
+- Relational database with five interconnected tables
+- Sample logistics datasets
 
-Currently under active development.
+## Getting Started
 
-Contributing
+1. Install MySQL Server and MySQL Workbench.
+2. Download the freight_analytics.sql file.
+3. Open the file in MySQL Workbench.
+4. Execute the script on a fresh database.
+5. Explore the sample data and analytical queries.
 
-Contributions, suggestions, and improvements are welcome.
+## Target Users
 
-License
+- Logistics professionals
+- Freight forwarders
+- Data analysts
+- SQL learners
 
-This project is licensed under the MIT License.
+## Development Roadmap
+
+- Advanced business analytics
+- Stored procedures
+- SQL views
+- Window functions
+- Automated reporting
+- Triggers and scheduled events
+
+## Contributing
+
+Suggestions, bug reports and contributions are welcome.
+
+## Project Status
+
+Early-stage development.
+
+## License
+
+MIT License.
